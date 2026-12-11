@@ -38,6 +38,7 @@ jobs:
           
           # Build for macOS
           GOOS=darwin GOARCH=amd64 go build -ldflags "-X github.com/rafabd1/SecretHound/cmd.Version=${{ env.VERSION }}" -o secrethound-${{ env.VERSION }}-darwin-amd64 ./cmd/secrethound/
+          GOOS=darwin GOARCH=arm64 go build -ldflags "-X github.com/rafabd1/SecretHound/cmd.Version=${{ env.VERSION }}" -o secrethound-${{ env.VERSION }}-darwin-arm64 ./cmd/secrethound/
 
       - name: Create Release
         id: create_release
@@ -53,3 +54,4 @@ jobs:
             secrethound-${{ env.VERSION }}-windows-amd64.exe
             secrethound-${{ env.VERSION }}-linux-amd64
             secrethound-${{ env.VERSION }}-darwin-amd64
+            secrethound-${{ env.VERSION }}-darwin-arm64

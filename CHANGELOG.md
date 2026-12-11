@@ -1,5 +1,10 @@
 # SecretHound Changelog
 
+## v1.3.4 (2026-12-11)
+
+### Release
+- Added a `darwin-arm64` binary for Apple Silicon Macs.
+
 ## v1.3.3 (2026-11-21)
 
 ### Semantic Model

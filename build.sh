@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Build script for SecretHound
-VERSION="1.3.3"
+VERSION="1.3.4"
 
 # Display build info
 echo "Building SecretHound $VERSION"
@@ -28,6 +28,7 @@ if [ "$1" == "release" ]; then
     
     # Build for macOS
     GOOS=darwin GOARCH=amd64 go build -ldflags "-X github.com/rafabd1/SecretHound/cmd.Version=$VERSION" -o release/secrethound-$VERSION-darwin-amd64 ./cmd/secrethound/
+    GOOS=darwin GOARCH=arm64 go build -ldflags "-X github.com/rafabd1/SecretHound/cmd.Version=$VERSION" -o release/secrethound-$VERSION-darwin-arm64 ./cmd/secrethound/
     
     echo "Release builds complete in $(pwd)/release/"
 fi

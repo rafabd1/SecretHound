@@ -10,7 +10,7 @@ import (
 
 // Build information
 var (
-	Version = "1.3.3"
+	Version = "1.3.4"
 )
 
 // versionCmd represents the version command
